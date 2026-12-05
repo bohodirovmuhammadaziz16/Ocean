@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --ocean-deep: #031522;
+    --ocean-midnight: #061F32;
+    --ocean-blue: #0B4560;
+    --ocean-cyan: #48D6E8;
+    --ocean-white: #EAF7FA;
+    --ocean-muted: #9BB4C0;
+  }
+
+  html {
+    background-color: #031522;
+    color: #EAF7FA;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: #031522;
+    color: #EAF7FA;
+    overflow-x: hidden;
+  }
+
+  h1, h2, .font-display {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #031522;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0B4560;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #48D6E8;
+}
+
+/* Gentle underwater ray & bubble keyframes (compositor-only) */
+@keyframes raySway {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) skewX(-6deg) scaleY(1);
+    opacity: 0.24;
+  }
+  50% {
+    transform: translate3d(18px, 0, 0) skewX(-2deg) scaleY(1.04);
+    opacity: 0.36;
+  }
+}
+
+@keyframes bubbleRise {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.85);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.45;
+  }
+  85% {
+    opacity: 0.3;
+  }
+  100% {
+    transform: translate3d(12px, -110vh, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+.animate-ray-sway {
+  animation: raySway 11s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-bubble-rise {
+  animation: bubbleRise var(--bubble-duration, 16s) linear infinite;
+  animation-delay: var(--bubble-delay, 0s);
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-ray-sway,
+  .animate-bubble-rise {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto !important;
+  }
+}

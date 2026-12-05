@@ -1,0 +1,6 @@
+{
+  "name": "DEEP WORLD — Okean Tubiga Ekspeditsiya",
+  "description": "Yer okeanlarining sirli chuqurliklariga interaktiv 3D sayohat, dengiz hayoti ensiklopediyasi, suv osti xaritasi va kashfiyot missiyalari.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,198 @@
+import { OceanLocation } from '../types/ocean';
+import { LOCAL_IMAGES } from '../assets/localImages';
+
+export const OCEAN_LOCATIONS: OceanLocation[] = [
+  {
+    id: 'mariana-trench',
+    name: 'Mariana botig‘i',
+    oceanOrSea: 'Tinch okeani (G‘arbiy qism)',
+    coordinates: '11°21′N, 142°12′E',
+    lon: 142.2,
+    lat: 11.35,
+    depthInfo: 'Maksimal chuqurlik: ~10,984 metr (Challenger Deep)',
+    maxDepthMeters: 10984,
+    biodiversity:
+      'Mariana shilliq balig‘i, gigant amfipodlar, ksenofioforlar va gidrotermal buloq mikroorganizmlari.',
+    environmentalFacts: [
+      'Tinch okeani plitasining Mariana plitasi ostiga siljishi (subduksiya) natijasida shakllangan.',
+      'Tubdagi gidrostatik bosim taxminan 1,086 bar (dengiz sathidan ming barobardan ziyod).',
+      'Hatto 10,900 metr chuqurlikda ham inson faoliyatidan qolgan mikroplastik izlari aniqlangan.',
+    ],
+    description:
+      'Sayyoramizdagi ma’lum bo‘lgan eng chuqur okean botig‘i. Yarim oy shaklidagi bu ulkan tektonik yoriq 2,550 kilometr uzunlikka cho‘zilgan.',
+    image: LOCAL_IMAGES.locationMarianaTrench,
+    fallbackImage: LOCAL_IMAGES.locationMarianaTrench,
+    svgX: 838,
+    svgY: 222,
+    regionType: 'trench',
+  },
+  {
+    id: 'great-barrier-reef',
+    name: 'Buyuk To‘siq rifi',
+    oceanOrSea: 'Marjon dengizi (Tinch okeani)',
+    coordinates: '18°17′S, 147°42′E',
+    lon: 147.7,
+    lat: -18.28,
+    depthInfo: 'Asosiy rif qatlami: 0 – 120 metr',
+    maxDepthMeters: 120,
+    biodiversity:
+      '1,500 dan ortiq baliq turlari, 400 dan ziyod qattiq marjon turlari, yashil dengiz toshbaqalari, dyugonlar va manta skatlari.',
+    environmentalFacts: [
+      '2,300 kilometrdan ortiq masofaga cho‘zilgan dunyodagi eng yirik tirik organizmlar tizimi (2,900 ga yaqin alohida rif).',
+      'Kosmik stansiyalardan qurollanmagan ko‘z bilan ham ko‘rinadigan yirik biologik tuzilma.',
+      'Okean suvining isishi marjonlarning oqarishiga (coral bleaching) jiddiy tahdid solmoqda.',
+    ],
+    description:
+      'Avstraliyaning shimoli-sharqiy sohili bo‘ylab joylashgan bu ulkan marjon tizimi millionlab dengiz turlari uchun hayotiy boshpanadir.',
+    image:
+      'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/ISS-45_StoryOfWater%2C_Great_Barrier_Reef%2C_Australia.jpg/330px-ISS-45_StoryOfWater%2C_Great_Barrier_Reef%2C_Australia.jpg',
+    fallbackImage: LOCAL_IMAGES.zoneCoralSunlit,
+    svgX: 856,
+    svgY: 325,
+    regionType: 'reef',
+  },
+  {
+    id: 'red-sea',
+    name: 'Qizil dengiz',
+    oceanOrSea: 'Hind okeani havzasi',
+    coordinates: '20°00′N, 38°00′E',
+    lon: 38.5,
+    lat: 20.0,
+    depthInfo: 'O‘rtacha: 490 m · Maksimal: ~2,211 metr (Suakin botig‘i)',
+    maxDepthMeters: 2211,
+    biodiversity:
+      '1,200 ga yaqin baliq turi (ularning ~10% faqat shu dengizga xos endemik turlar), kloun baliqlar, akulalar va rang-barang marjon bog‘lari.',
+    environmentalFacts: [
+      'Yuqori bug‘lanish va daryolar quyilmasligi sababli dunyodagi eng sho‘r ochiq dengizlardan biri (sho‘rligi 40‰ atrofida).',
+      'Afrika va Arabiston tektonik plitalari bir-biridan uzoqlashayotgan faol rift vodiysi ustida joylashgan.',
+      'Qizil dengizning shimoliy marjonlari yuqori haroratga nisbatan noyob chidamlilik ko‘rsatadi.',
+    ],
+    description:
+      'Issiq va nihoyatda tiniq suvlari bilan mashhur noyob marjon dengizi; endemik dengiz hayoti va suv osti rift tuzilmalari bilan ajralib turadi.',
+    image: LOCAL_IMAGES.zoneCoralSunlit,
+    fallbackImage: LOCAL_IMAGES.zoneCoralSunlit,
+    svgX: 590,
+    svgY: 204,
+    regionType: 'sea',
+  },
+  {
+    id: 'pacific-ocean',
+    name: 'Tinch okeani',
+    oceanOrSea: 'Jahon okeani',
+    coordinates: '0°00′N, 160°00′W',
+    lon: -155.0,
+    lat: 2.0,
+    depthInfo: 'O‘rtacha: ~4,280 m · Maksimal: ~10,984 m',
+    maxDepthMeters: 10984,
+    biodiversity:
+      'Moviy kitlar, manta skatlari, gigant kalmarlar, orkalar, dengiz toshbaqalari va «Olovli halqa» gidrotermal ekotizimlari.',
+    environmentalFacts: [
+      'Yer yuzasining qariyb uchdan bir qismini (~165.2 million km²) egallagan eng katta va eng chuqur okean.',
+      'Barcha quruqlik maydonlarini qo‘shib hisoblagandan ham kattaroq hududni qamrab oladi.',
+      'El-Nino va La-Nina hodisalari global iqlim tizimiga kuchli ta’sir ko‘rsatadi.',
+    ],
+    description:
+      'Sayyoramizdagi eng ulkan suv havzasi. Unda dunyodagi eng chuqur botiqlar, minglab vulqon orollar va keng pelagik migratsiya yo‘llari joylashgan.',
+    image: LOCAL_IMAGES.heroOceanAbyss,
+    fallbackImage: LOCAL_IMAGES.heroOceanAbyss,
+    svgX: 112,
+    svgY: 252,
+    regionType: 'ocean',
+  },
+  {
+    id: 'atlantic-ocean',
+    name: 'Atlantika okeani',
+    oceanOrSea: 'Jahon okeani',
+    coordinates: '14°00′S, 25°00′W',
+    lon: -28.0,
+    lat: -14.0,
+    depthInfo: 'O‘rtacha: ~3,646 m · Maksimal: ~8,376 m (Puerto-Riko botig‘i)',
+    maxDepthMeters: 8376,
+    biodiversity:
+      'Shimoliy Atlantika kitlari, delfinlar, qilichbaliqlar, gigant izopodlar va O‘rta Atlantika tizmasidagi gidrotermal jonzotlar.',
+    environmentalFacts: [
+      'Tubidan qariyb 16,000 kilometr uzunlikdagi O‘rta Atlantika suv osti tog‘ tizmasi o‘tadi.',
+      'Golfstrim oqimi Shimoliy Yevropa iqlimini yumshatishda hal qiluvchi ahamiyatga ega.',
+      'Sargasso dengizi qirg‘og‘i bo‘lmagan yagona dengiz bo‘lib, okean oqimlari bilan chegaralangan.',
+    ],
+    description:
+      'Amerika hamda Yevropa-Afrika qit’alari orasida cho‘zilgan, global termohalin aylanishda markaziy rol o‘ynaydigan ikkinchi eng yirik okean.',
+    image: LOCAL_IMAGES.speciesDolphinPod,
+    fallbackImage: LOCAL_IMAGES.speciesDolphinPod,
+    svgX: 398,
+    svgY: 266,
+    regionType: 'ocean',
+  },
+  {
+    id: 'indian-ocean',
+    name: 'Hind okeani',
+    oceanOrSea: 'Jahon okeani',
+    coordinates: '20°00′S, 80°00′E',
+    lon: 78.0,
+    lat: -20.0,
+    depthInfo: 'O‘rtacha: ~3,741 m · Maksimal: ~7,290 m (Yava botig‘i)',
+    maxDepthMeters: 7290,
+    biodiversity:
+      'Manta skatlari, kit akulalari, selakant (qadimiy qanotoyoqli baliq), dyugonlar va marjon atollari.',
+    environmentalFacts: [
+      'Dunyodagi eng iliq okean bo‘lib, musson shamollari ta’sirida oqimlari mavsumiy ravishda yo‘nalishini o‘zgartiradi.',
+      'G‘arbiy qismida qadimgi «tirik qazilma» sanalgan selakant (Latimeria chalumnae) yashaydi.',
+      'Sayyoradagi eng muhim dengiz savdo va ekologik migratsiya yo‘laklaridan biri.',
+    ],
+    description:
+      'Osiyo, Afrika va Avstraliya oralig‘idagi iliq suvli okean; musson oqimlari va noyob tropik bioxilma-xilligi bilan ajralib turadi.',
+    image: LOCAL_IMAGES.speciesMantaRay,
+    fallbackImage: LOCAL_IMAGES.speciesMantaRay,
+    svgX: 695,
+    svgY: 312,
+    regionType: 'ocean',
+  },
+  {
+    id: 'arctic-ocean',
+    name: 'Shimoliy Muz okeani',
+    oceanOrSea: 'Jahon okeani (Arktika)',
+    coordinates: '85°00′N, 0°00′E',
+    lon: 0.0,
+    lat: 80.0,
+    depthInfo: 'O‘rtacha: ~1,205 m · Maksimal: ~5,450 m (Molloy chuqurligi)',
+    maxDepthMeters: 5450,
+    biodiversity:
+      'Narvallar, beluga kitlari, Grenlandiya akulalari, muz osti planktonlari va Arktika meduzalari.',
+    environmentalFacts: [
+      'Besh okean ichida eng kichigi va eng sayozidir, ammo keng qutb muz qatlamini o‘z ichiga oladi.',
+      'Bu yerda yashovchi Grenlandiya akulasi umurtqali hayvonlar orasida eng uzoq (250–400 yilgacha) umr ko‘radi.',
+      'Global iqlim o‘zgarishi oqibatida Arktika muzlari boshqa hududlarga nisbatan tezroq erimoqda.',
+    ],
+    description:
+      'Shimoliy qutbni o‘rab turuvchi sovuq okean. Muz qalqoni ostida ekstremal haroratga moslashgan noyob qutb jonzotlari yashaydi.',
+    image: LOCAL_IMAGES.speciesBioluminescentJelly,
+    fallbackImage: LOCAL_IMAGES.speciesBioluminescentJelly,
+    svgX: 500,
+    svgY: 54,
+    regionType: 'ocean',
+  },
+  {
+    id: 'southern-ocean',
+    name: 'Janubiy okean',
+    oceanOrSea: 'Antarktika atrofi suv havzasi',
+    coordinates: '65°00′S, 0°00′E',
+    lon: 0.0,
+    lat: -63.0,
+    depthInfo: 'O‘rtacha: ~3,270 m · Maksimal: ~7,235 m (Janubiy Sandvich botig‘i)',
+    maxDepthMeters: 7235,
+    biodiversity:
+      'Antarktika krillari, moviy kitlar, orkalar, imperator pingvinlari va sovuqqa chidamli muz baliqlari.',
+    environmentalFacts: [
+      'Antarktika sirkumpolyar oqimi qit’ani uzluksiz aylanib chiqib, dunyodagi eng kuchli okean oqimini hosil qiladi.',
+      'Milliardsiz krill to‘dalari sayyoradagi eng yirik kitlarning asosiy ozuqa manbai hisoblanadi.',
+      'Sovuq suvlari atmosferadan katta miqdorda karbonat angidridni yutib, iqlim muvozanatini saqlaydi.',
+    ],
+    description:
+      'Antarktidani o‘rab turgan shiddatli va ozuqa moddalariga boy sovuq suv havzasi. Dunyodagi eng yirik kitlar shu yerda oziqlanadi.',
+    image: LOCAL_IMAGES.speciesBlueWhale,
+    fallbackImage: LOCAL_IMAGES.speciesBlueWhale,
+    svgX: 520,
+    svgY: 448,
+    regionType: 'ocean',
+  },
+];
